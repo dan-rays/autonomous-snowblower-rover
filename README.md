@@ -113,10 +113,4 @@ Mission Planner (Windows) was used for all configuration. QGroundControl was tes
 
 ---
 
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
 *Built by Danny Alrayyes*
